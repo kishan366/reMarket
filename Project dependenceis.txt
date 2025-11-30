@@ -1,0 +1,60 @@
+#frontend
+
+# Create Vite React project
+npm create vite@latest remarkeyt-auth --template react
+cd remarkeyt-auth
+
+# Install dependencies
+npm install react-router-dom axios
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+# Remove any existing tailwindcss installation
+npm uninstall tailwindcss
+
+# Install Tailwind CSS v3 (stable version)
+npm install -D tailwindcss@3 postcss autoprefixer
+
+# Now this command will work
+npx tailwindcss init -p
+
+# 1. Navigate to your project directory
+cd C:\Re-Market\remarkeyt-auth
+
+# 2. Install Tailwind CSS v3 and dependencies
+npm install -D tailwindcss@3 postcss autoprefixer
+
+# 3. Initialize Tailwind (this will work now)
+npx tailwindcss init -p
+
+# 4. Install React Router for navigation
+npm install react-router-dom
+
+# 5. Install Axios for API calls
+npm install axios
+
+
+#backend 
+
+# Create backend folder
+cd C:\Re-Market
+mkdir remarkeyt-backend
+cd remarkeyt-backend
+
+# Initialize Node.js project
+npm init -y
+
+# Install essential packages
+npm install express mongoose bcryptjs jsonwebtoken cors dotenv nodemailer
+npm install -D nodemon
+
+# Install missing dependencies
+npm install express mongoose bcryptjs jsonwebtoken cors dotenv nodemailer
+
+cd C:\Re-Market\remarkeyt-backend
+npm install multer uuid
+
+cd C:\Re-Market\remarkeyt-auth
+npm install react-router-dom
+
+npm install react-router-dom
